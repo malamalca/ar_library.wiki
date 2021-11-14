@@ -7,7 +7,7 @@ Objects has a large number of usages:
 * as a continuous 2d band in detail graphics - eg waterproofing barrier
 * as marker for infrastructure lines that have their safety zones with specified widths
 
-![arPolyline Examples](https://github.com/malamalca/ar_library/raw/main/images/arPolyline.png)
+<img src="https://github.com/malamalca/ar_library/raw/main/images/arPolylinePreview.png" alt="arPolyline Preview" width="30%" />
 
 ## arPregledniTrikotnik
 

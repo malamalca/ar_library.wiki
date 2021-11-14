@@ -1,5 +1,3 @@
-# 1. arPolyline
-
 This is one of the most used objects in library. It's intent is to display 2d band with specified thickness, fill and border lines. 
 Polyline is dynamically editable via it's hotspots. 
 

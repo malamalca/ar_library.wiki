@@ -1,5 +1,3 @@
-## 2D Objects
-
 | Name     | Image | Descript |
 |----------|-------|----------|
 | arDoor2D | ![arDoor2D](https://github.com/malamalca/ar_library/blob/main/Library_Src/2D/arDoor2D/images/Picture_0.png) | Simple 2D parametric door to be used in line drawings |
